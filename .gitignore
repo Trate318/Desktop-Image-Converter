@@ -1,3 +1,7 @@
 .DS_Store
 .DS_Store
 main_old.py
+/build
+/dist
+/.venv
+__pycache__/
